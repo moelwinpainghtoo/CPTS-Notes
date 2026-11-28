@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
+                "file": "CPTS Notes/Utilities/Password Attack.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "File Upload"
+              "title": "Password Attack"
             }
           },
           {
@@ -49,8 +49,7 @@
               "title": "Application Enumeration"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -187,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
+                "file": "CPTS Notes/AD/AD Enumeration & Attack.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,8 +224,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4ab18e2466770fab",
+  "active": "47302898846a78db",
   "lastOpenFiles": [
+    "CPTS Notes/Utilities/Password Attack.md",
+    "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
     "CPTS Notes/_tmp-vs-echo.txt",
     "CPTS Notes/_tmp-vs-activity.txt",
     "CPTS Notes/_tmp-vs-benign.txt",
@@ -237,13 +238,11 @@
     "CPTS Notes/_tmp-vs-odp.txt",
     "CPTS Notes/_tmp-vs-encrypted-legacy.txt",
     "CPTS Notes/_tmp-vs-tcd-legacy.txt",
-    "CPTS Notes/_tmp-vs-tcd.txt",
     "CPTS Notes/Cloud/K8.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IMAP, POP3 (143,993,110,995).md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Inclusion.md",
-    "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
     "CPTS Notes/tmp-pdfs/good-contact.jpg",
     "CPTS Notes/tmp-pdfs/dev-contact.jpg",
@@ -270,7 +269,6 @@
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/SMTP 25,587,465.md",
     "CPTS Notes/Methodology/Web/LFI → Source Code Disclosure → Arbitrary File Upload → File Inclusion → RCE.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
-    "CPTS Notes/Utilities/Password Attack.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/MySQL & MSSQL.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/MySQL 3306.md"
   ]
