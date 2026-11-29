@@ -1,0 +1,10 @@
+# Nmap 7.95 scan initiated Sun Nov 29 13:26:09 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -Pn -sT -p 445 --packet-trace --reason -oN "evidence-vole ur\\02-445-trace.txt" 10.129.232.130
+CONN (13.1250s) TCP localhost > 10.129.232.130:445 => Operation now in progress
+CONN (13.1260s) TCP localhost > 10.129.232.130:445 => An attempt was made to access a socket in a way forbidden by it
+Nmap scan report for 10.129.232.130
+Host is up, received user-set (0.0010s latency).
+
+PORT    STATE    SERVICE      REASON
+445/tcp filtered microsoft-ds admin-prohibited
+
+# Nmap done at Sun Nov 29 13:26:22 2026 -- 1 IP address (1 host up) scanned in 13.13 seconds

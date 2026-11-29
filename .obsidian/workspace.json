@@ -228,6 +228,15 @@
   },
   "active": "960a888bb9317926",
   "lastOpenFiles": [
+    "CPTS Notes/krb5-voleur.conf",
+    "CPTS Notes/evidence-10.129.232.130/read-only-enum-summary.md",
+    "CPTS Notes/evidence-vole ur/02-445-trace.txt",
+    "CPTS Notes/evidence-10.129.232.130/wsl-ad-targeted.txt",
+    "CPTS Notes/evidence-10.129.232.130/ad-targeted.txt",
+    "CPTS Notes/evidence-vole ur/01-full-tcp.txt",
+    "CPTS Notes/evidence-vole ur",
+    "CPTS Notes/evidence-10.129.232.130/tcp-full.txt",
+    "CPTS Notes/evidence-10.129.232.130",
     "CPTS Notes/Utilities/Shells.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
@@ -241,13 +250,6 @@
     "CPTS Notes/_tmp-vs-echo.txt",
     "CPTS Notes/_tmp-vs-activity.txt",
     "CPTS Notes/_tmp-vs-benign.txt",
-    "CPTS Notes/_tmp-vs-dir-encrypted.txt",
-    "CPTS Notes/_tmp-vs-class2.txt",
-    "CPTS Notes/_tmp-vs-class.txt",
-    "CPTS Notes/_tmp-vs-index-modern.txt",
-    "CPTS Notes/_tmp-vs-odp.txt",
-    "CPTS Notes/_tmp-vs-encrypted-legacy.txt",
-    "CPTS Notes/_tmp-vs-tcd-legacy.txt",
     "CPTS Notes/Cloud/K8.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IMAP, POP3 (143,993,110,995).md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Inclusion.md",
@@ -271,8 +273,6 @@
     "CPTS Notes/01 - Reconnaissance & Enumeration/Web Enumeration.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/Redis 6379.md",
     "CPTS Notes/Start Here.md",
-    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/SMTP 25,587,465.md",
-    "CPTS Notes/Methodology/Web/LFI → Source Code Disclosure → Arbitrary File Upload → File Inclusion → RCE.md",
-    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md"
+    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/SMTP 25,587,465.md"
   ]
 }

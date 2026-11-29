@@ -1,0 +1,7 @@
+# Nmap 7.95 scan initiated Sun Nov 29 13:24:13 2026 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -Pn -sT -T3 --reason -p- -oN "C:\\Users\\Lenovo\\Documents\\CPTS Exam Notes\\CPTS Notes\\CPTS Notes\\evidence-vole ur\\01-full-tcp.txt" 10.129.232.130
+Nmap scan report for 10.129.232.130
+Host is up, received user-set (0.0012s latency).
+All 65535 scanned ports on 10.129.232.130 are in ignored states.
+Not shown: 65535 filtered tcp ports (admin-prohibited)
+
+# Nmap done at Sun Nov 29 13:24:42 2026 -- 1 IP address (1 host up) scanned in 29.98 seconds
