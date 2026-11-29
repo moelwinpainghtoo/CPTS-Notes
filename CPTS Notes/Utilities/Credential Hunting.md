@@ -169,7 +169,7 @@ foreach($user in ((ls C:\users).fullname)){cat "$user\AppData\Roaming\Microsoft\
 
 ### PowerShell Credentials
 
-Finding PowerShell Credentials Files
+Finding PowerShell Credentials Files (connection.xml)
 
 ```powershell
 Get-ChildItem C:\ -Recurse -Include *.ps1 -ErrorAction SilentlyContinue |
