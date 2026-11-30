@@ -8,6 +8,10 @@ klist
 
 # Alternative
 kinit alex
+
+# for SMB access
+export KRB5CCNAME=/path/to/user.ccache
+kvno cifs/DC.example.htb
 ```
 
 
