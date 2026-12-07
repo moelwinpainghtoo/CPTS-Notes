@@ -386,3 +386,19 @@ It's important to note that default ports can be changed during installation or 
 - **Default paths:** Check Version:
     - `/admin.cfm`
     - `/CFIDE/administrator/index.cfm`
+
+## Glassfish
+
+Check creds
+
+```bash
+<GF>/glassfish/domains/<domain>/config/local-password
+<GF>/glassfish/domains/<domain>/config/admin-keyfile
+<GF>/glassfish/domains/<domain>/config/keyfile
+<GF>/glassfish/domains/<domain>/config/domain.xml
+<GF>/glassfish/domains/<domain>/config/login.conf
+<GF>/glassfish/domains/<domain>/config/secure.admin
+<GF>/glassfish/domains/<domain>/config/password-aliases
+<GF>/glassfish/domains/<domain>/config/keystore.jks
+<GF>/glassfish/domains/<domain>/config/cacerts.jks
+```
