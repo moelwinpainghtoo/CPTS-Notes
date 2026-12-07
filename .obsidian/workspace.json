@@ -49,7 +49,8 @@
               "title": "Windows Privilege Escalation"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "rdp disable",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -104,8 +105,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
+                "file": "CPTS Notes/02 - Exploitation/Application Exploitation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,8 +225,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47302898846a78db",
+  "active": "4ab18e2466770fab",
   "lastOpenFiles": [
+    "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
     "CPTS Notes/Start Here.md",
@@ -239,7 +240,6 @@
     "CPTS Notes/Utilities/Password Attack.md",
     "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/Methodology/AD/Password Attack.md",
-    "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/evidence-vole ur/ad-fast-lane-summary.md",
     "CPTS Notes/2026-11-29_215309_aiacas.json",
     "CPTS Notes/2026-11-29_215309_ntauthstores.json",
