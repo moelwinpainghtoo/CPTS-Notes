@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "import-cli",
+                "query": "import-clixml",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -228,10 +228,12 @@
   },
   "active": "960a888bb9317926",
   "lastOpenFiles": [
+    "CPTS Notes/02 - Exploitation/Application Exploitation.md",
+    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IPMI 623 (UDP).md",
+    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/Utilities/Password Attack.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/AD/AD Enumeration & Attack.md",
-    "CPTS Notes/02 - Exploitation/Application Exploitation.md",
     "CPTS Notes/AD/Notes.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
@@ -239,7 +241,6 @@
     "Untitled",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
-    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/Methodology/AD/Password Attack.md",
     "CPTS Notes/evidence-vole ur/ad-fast-lane-summary.md",
     "CPTS Notes/2026-11-29_215309_aiacas.json",
@@ -272,7 +273,6 @@
     "CPTS Notes/Utilities/SQLMap.md",
     "CPTS Notes/02 - Exploitation/API Exploitation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
-    "CPTS Notes/Utilities/File Transfer.md",
-    "CPTS Notes/01 - Reconnaissance & Enumeration/Web Enumeration.md"
+    "CPTS Notes/Utilities/File Transfer.md"
   ]
 }
