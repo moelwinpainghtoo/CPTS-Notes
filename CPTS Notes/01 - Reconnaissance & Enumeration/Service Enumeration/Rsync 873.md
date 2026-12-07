@@ -18,7 +18,8 @@ nc -nv <IP> 873
 ### Enumerate share
 
 ```bash
-rsync -av --list-only rsync://<IP>/dev
+rsync -av --list-only rsync://user@<IP>/dev
+rsync rsync://user@<IP>/dev
 ```
 
 ### Download files
