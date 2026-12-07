@@ -41,16 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+                "file": "CPTS Notes/Utilities/Credential Hunting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Windows Privilege Escalation"
+              "title": "Credential Hunting"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "import-cli",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -105,7 +105,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -187,7 +188,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/AD/AD Enumeration & Attack.md",
+                "file": "CPTS Notes/Utilities/Credential Hunting.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -225,20 +226,20 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "4ab18e2466770fab",
+  "active": "960a888bb9317926",
   "lastOpenFiles": [
+    "CPTS Notes/Utilities/Password Attack.md",
+    "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+    "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
     "CPTS Notes/AD/Notes.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
-    "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
     "CPTS Notes/Start Here.md",
     "Untitled",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
-    "CPTS Notes/Utilities/Password Attack.md",
-    "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/Methodology/AD/Password Attack.md",
     "CPTS Notes/evidence-vole ur/ad-fast-lane-summary.md",
     "CPTS Notes/2026-11-29_215309_aiacas.json",
