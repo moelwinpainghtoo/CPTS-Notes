@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
+                "file": "CPTS Notes/Reporting.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RDP 3389"
+              "title": "Reporting"
             }
           },
           {
@@ -49,7 +49,8 @@
               "title": "File Upload"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -186,7 +187,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/AD/Notes.md",
+                "file": "CPTS Notes/Reporting.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -224,9 +225,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0ad3b72cef29845d",
+  "active": "4ab18e2466770fab",
   "lastOpenFiles": [
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
+    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/XSS.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
@@ -237,7 +239,6 @@
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IPMI 623 (UDP).md",
     "CPTS Notes/Utilities/Password Attack.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
-    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/Start Here.md",
     "Untitled",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
