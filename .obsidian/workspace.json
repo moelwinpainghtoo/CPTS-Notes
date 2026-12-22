@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+                "file": "CPTS Notes/Utilities/SQLMap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Linux Privilege Escalation"
+              "title": "SQLMap"
             }
           }
         ],
@@ -188,7 +188,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+                "file": "CPTS Notes/Utilities/SQLMap.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -229,8 +229,8 @@
   "active": "0c1c06969f7cc8e2",
   "lastOpenFiles": [
     "CPTS Notes/Utilities/File Transfer.md",
-    "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+    "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Inclusion.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/XSS.md",
