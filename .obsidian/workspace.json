@@ -50,7 +50,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -188,7 +188,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/Utilities/Credential Hunting.md",
+                "file": "CPTS Notes/02 - Exploitation/Web Exploitation/XSS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -226,11 +226,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c1c06969f7cc8e2",
+  "active": "960a888bb9317926",
   "lastOpenFiles": [
+    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/XSS.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IMAP, POP3 (143,993,110,995).md",
-    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/SMTP.md",
