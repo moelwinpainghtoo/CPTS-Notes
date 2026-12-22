@@ -84,7 +84,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "eyewit",
+                "query": "gogs",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -226,7 +226,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c1c06969f7cc8e2",
+  "active": "b9608182f5bd9cc7",
   "lastOpenFiles": [
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
