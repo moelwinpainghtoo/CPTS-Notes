@@ -42,12 +42,12 @@
             }
           },
           {
-            "id": "0c1c06969f7cc8e2",
+            "id": "32529bea8052ae9d",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,11 +55,11 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Linux Privilege Escalation"
+              "title": "RDP 3389"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -197,7 +197,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -235,11 +235,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "960a888bb9317926",
+  "active": "32529bea8052ae9d",
   "lastOpenFiles": [
+    "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
+    "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+    "CPTS Notes/Reconnaissance %26 Enumeration/RDP 3389.md",
+    "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+    "CPTS Notes/Reconnaissance %26 Enumeration",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
     "CPTS Notes/AD/Notes.md",
-    "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
@@ -255,15 +259,12 @@
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/DNS 53.md",
     "CPTS Notes/Reporting.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
-    "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/Rsync 873.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/IPMI 623 (UDP).md",
     "CPTS Notes/Utilities/Password Attack.md",
-    "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/Start Here.md",
     "Untitled",
-    "CPTS Notes/Methodology/AD/Password Attack.md",
     "CPTS Notes/2026-11-29_215309_aiacas.json",
     "CPTS Notes/2026-11-29_215309_ntauthstores.json",
     "CPTS Notes/2026-11-29_215309_rootcas.json",
@@ -272,7 +273,6 @@
     "CPTS Notes/DC_dc.voleur.htb_2026-11-29_215306_2026-11-29_215309_domains.json",
     "CPTS Notes/DC_dc.voleur.htb_2026-11-29_215306_2026-11-29_215309_computers.json",
     "CPTS Notes/DC_dc.voleur.htb_2026-11-29_215306_2026-11-29_215309_groups.json",
-    "CPTS Notes/DC_dc.voleur.htb_2026-11-29_215306_2026-11-29_215309_users.json",
     "CPTS Notes/tmp-pdfs/good-contact.jpg",
     "CPTS Notes/tmp-pdfs/dev-contact.jpg",
     "CPTS Notes/tmp-pdfs/good-11.png",
