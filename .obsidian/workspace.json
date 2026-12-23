@@ -30,12 +30,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
+                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Application Enumeration"
+              "title": "NFS 111,2049"
             }
           },
           {
@@ -52,7 +55,8 @@
               "title": "Credential Hunting"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -190,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/AD/Notes.md",
+                "file": "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -228,9 +232,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b9608182f5bd9cc7",
+  "active": "960a888bb9317926",
   "lastOpenFiles": [
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
+    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
     "CPTS Notes/Utilities/File Transfer.md",
@@ -247,7 +252,6 @@
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/DNS 53.md",
     "CPTS Notes/Reporting.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
-    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/Rsync 873.md",
