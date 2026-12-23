@@ -83,7 +83,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tomcat",
+                "query": "grovy",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -225,7 +225,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47302898846a78db",
+  "active": "b9608182f5bd9cc7",
   "lastOpenFiles": [
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
