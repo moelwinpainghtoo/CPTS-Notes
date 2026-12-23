@@ -58,8 +58,7 @@
               "title": "Linux Privilege Escalation"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
+                "file": "CPTS Notes/AD/Notes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -235,8 +234,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "0c1c06969f7cc8e2",
+  "active": "47302898846a78db",
   "lastOpenFiles": [
+    "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/AD/Notes.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
@@ -245,7 +245,6 @@
     "CPTS Notes/Utilities/File Transfer.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/SQL Injection.md",
     "CPTS Notes/Utilities/SQLMap.md",
-    "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Upload.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/File Inclusion.md",
     "CPTS Notes/02 - Exploitation/Web Exploitation/XSS.md",
