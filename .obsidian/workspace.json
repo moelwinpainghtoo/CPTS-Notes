@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
+                "file": "CPTS Notes/Utilities/Credential Hunting.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -55,11 +55,10 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "RDP"
+              "title": "Credential Hunting"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -197,7 +196,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
+                "file": "CPTS Notes/AD/Notes.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -235,17 +234,17 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "32529bea8052ae9d",
+  "active": "47302898846a78db",
   "lastOpenFiles": [
-    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
+    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+    "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
     "CPTS Notes/Reconnaissance %26 Enumeration/RDP 3389.md",
     "CPTS Notes/03 - Post Exploitation/Linux Privilege Escalation.md",
     "CPTS Notes/Reconnaissance %26 Enumeration",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/NFS 111,2049.md",
     "CPTS Notes/AD/Notes.md",
-    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Application Enumeration.md",
     "CPTS Notes/02 - Exploitation/Application Exploitation.md",
     "CPTS Notes/Utilities/File Transfer.md",
