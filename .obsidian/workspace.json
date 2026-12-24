@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+                "file": "CPTS Notes/AD/AD Enumeration & Attack.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Windows Privilege Escalation"
+              "title": "AD Enumeration & Attack"
             }
           },
           {
@@ -76,7 +76,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -214,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+                "file": "CPTS Notes/AD/AD Enumeration & Attack.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -252,12 +252,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "033b187883616bcf",
+  "active": "960a888bb9317926",
   "lastOpenFiles": [
-    "CPTS Notes/Utilities/File Transfer.md",
-    "CPTS Notes/AD/Notes.md",
-    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
+    "CPTS Notes/AD/Notes.md",
+    "CPTS Notes/Utilities/File Transfer.md",
+    "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
     "CPTS Notes/Reconnaissance %26 Enumeration/RDP 3389.md",
