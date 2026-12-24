@@ -75,7 +75,8 @@
               "title": "Windows Privilege Escalation"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -213,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/AD/Notes.md",
+                "file": "CPTS Notes/AD/AD Enumeration & Attack.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -251,11 +252,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47302898846a78db",
+  "active": "960a888bb9317926",
   "lastOpenFiles": [
+    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/AD/AD Enumeration & Attack.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
-    "CPTS Notes/AD/Notes.md",
     "CPTS Notes/Utilities/File Transfer.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
