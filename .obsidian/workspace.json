@@ -64,7 +64,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CPTS Notes/Utilities/File Transfer.md",
+                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -72,7 +72,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "File Transfer"
+              "title": "Windows Privilege Escalation"
             }
           }
         ],
@@ -110,7 +110,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "targeted",
+                "query": "dnsadmin",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -214,7 +214,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "CPTS Notes/Utilities/File Transfer.md",
+                "file": "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -254,9 +254,9 @@
   },
   "active": "033b187883616bcf",
   "lastOpenFiles": [
+    "CPTS Notes/Utilities/File Transfer.md",
     "CPTS Notes/AD/Notes.md",
     "CPTS Notes/Utilities/Credential Hunting.md",
-    "CPTS Notes/Utilities/File Transfer.md",
     "CPTS Notes/03 - Post Exploitation/Windows Privilege Escalation.md",
     "CPTS Notes/02 - Exploitation/Service Exploitation/RDP.md",
     "CPTS Notes/01 - Reconnaissance & Enumeration/Service Enumeration/RDP 3389.md",
