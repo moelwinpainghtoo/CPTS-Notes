@@ -109,7 +109,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "EnableAllTokenPrivs.ps1",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -130,8 +130,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -251,7 +250,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "47302898846a78db",
+  "active": "0ad3b72cef29845d",
   "lastOpenFiles": [
     "CPTS Notes/Utilities/Credential Hunting.md",
     "CPTS Notes/Utilities/File Transfer.md",
